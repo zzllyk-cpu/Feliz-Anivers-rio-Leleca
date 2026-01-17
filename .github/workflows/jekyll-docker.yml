@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagem para Letícia</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ffe6f2, #ffb3d9);
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #d63384;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        .emoji {
+            font-size: 1.5em;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Uma Mensagem Especial para Letícia 💗</h1>
+        <p>Letícia, desde que a gente virou amigo eu tenho a certeza de que você foi a melhor coisa que poderia ter me acontecido. Sua amizade me fortalece a cada dia mais, conversar com você é encantador, até mesmo das coisas mais idiotas. Peço perdão se te magoei alguma vez ou te deixei triste, saiba que eu só quero o seu melhor. (não mate mais o manjeridog😓) Eu te amo demais e tenho certeza que você sabe disso, quero te desejar tudo de bom e que a gente tenha mais muitos momentos juntos, Eu Te Amo!💗</p>
+        <p class="emoji">❤️ João Pedro</p>
+        <div class="footer">
+            Compartilhado com amor e amizade.
+        </div>
+    </div>
+</body>
+</html>
